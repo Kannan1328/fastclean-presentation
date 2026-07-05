@@ -1,0 +1,147 @@
+[
+    {
+        "result": {
+            "from_date": "2025/10/01",
+            "to_date": "2025/10/31",
+            "branch": "فاست كلين الأوتوماتيكي لغسيل السجاد",
+            "orders": [
+                {
+                    "id": "57039",
+                    "reference": "57706-106",
+                    "date": "2025/10/02",
+                    "time": "03:27:14 PM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "100.38",
+                    "vat": "4.78",
+                    "paid": "0.00",
+                    "remaining": "100.38",
+                    "case_type": "Credit Bill"
+                },
+                {
+                    "id": "57047",
+                    "reference": "57714-106",
+                    "date": "2025/10/05",
+                    "time": "03:38:21 PM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "146.11",
+                    "vat": "6.96",
+                    "paid": "0.00",
+                    "remaining": "146.11",
+                    "case_type": "Credit Bill"
+                },
+                {
+                    "id": "57103",
+                    "reference": "57732-106",
+                    "date": "2025/10/09",
+                    "time": "03:31:29 PM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "75.23",
+                    "vat": "3.58",
+                    "paid": "0.00",
+                    "remaining": "75.23",
+                    "case_type": "Credit Bill"
+                },
+                {
+                    "id": "57234",
+                    "reference": "57743-106",
+                    "date": "2025/10/12",
+                    "time": "10:48:00 AM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "113.14",
+                    "vat": "5.39",
+                    "paid": "0.00",
+                    "remaining": "113.14",
+                    "case_type": "Credit Bill"
+                },
+                {
+                    "id": "57282",
+                    "reference": "56652-106",
+                    "date": "2025/10/14",
+                    "time": "02:41:55 PM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "108.94",
+                    "vat": "5.19",
+                    "paid": "0.00",
+                    "remaining": "108.94",
+                    "case_type": "Credit Bill"
+                },
+                {
+                    "id": "57383",
+                    "reference": "56665-106",
+                    "date": "2025/10/16",
+                    "time": "05:29:41 PM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "174.25",
+                    "vat": "8.30",
+                    "paid": "0.00",
+                    "remaining": "174.25",
+                    "case_type": "Credit Bill"
+                },
+                {
+                    "id": "57496",
+                    "reference": "56690-106",
+                    "date": "2025/10/23",
+                    "time": "02:04:08 PM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "28.82",
+                    "vat": "1.37",
+                    "paid": "0.00",
+                    "remaining": "28.82",
+                    "case_type": "Credit Bill"
+                },
+                {
+                    "id": "57557",
+                    "reference": "56696-106",
+                    "date": "2025/10/26",
+                    "time": "09:46:08 AM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "196.72",
+                    "vat": "9.37",
+                    "paid": "0.00",
+                    "remaining": "196.72",
+                    "case_type": "Credit Bill"
+                },
+                {
+                    "id": "57730",
+                    "reference": "56558-106",
+                    "date": "2025/10/29",
+                    "time": "12:45:40 PM",
+                    "customer_name": "S.K.T مغسلة اسكاشول",
+                    "mobile": "971507839866",
+                    "area": "مصفح الصناعية",
+                    "net_amount": "70.77",
+                    "vat": "3.37",
+                    "paid": "0.00",
+                    "remaining": "70.77",
+                    "case_type": "Credit Bill"
+                }
+            ],
+            "totals": {
+                "orders_count": "9",
+                "qty": "45.00",
+                "meter": "193.21",
+                "total_vat": "48.31",
+                "total_amount": "1,014.36",
+                "total_paid": "0.00",
+                "total_rest": "1,014.36",
+                "discount": "0.00"
+            }
+        }
+    }
+]
